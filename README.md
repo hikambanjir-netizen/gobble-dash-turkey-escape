@@ -1,8 +1,8 @@
 # Gobble Dash — Turkey Escape
 
-[![make.fun competition](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun rank](https://make.fun/badge/turkey-run-game-01.svg?kind=rank)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun reward](https://make.fun/badge/turkey-run-game-01.svg?kind=reward)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/hikambanjir-netizen/gobble-dash-turkey-escape/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/hikambanjir-netizen/gobble-dash-turkey-escape/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 Thanksgiving is coming — and so is the farmer. **Gobble Dash** is a complete,
 original turkey escape game: you are the turkey, and dinner is not an option.
