@@ -83,7 +83,7 @@ export class Screens {
 
     // The hero turkey, big and proud, centre-left and clear of the text.
     ctx.save();
-    ctx.translate(268, 448);
+    ctx.translate(208, 452);
     ctx.scale(2.4, 2.4);
     ctx.fillStyle = PALETTE.turkeyFeather;
     const angles = [-0.85, -0.45, 0, 0.45, 0.85];
